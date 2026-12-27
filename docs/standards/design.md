@@ -1,14 +1,3 @@
-Editing DESIGN.md
-Analyzed DESIGN.md:L42-55
-Edited DESIGN.md
-
-两件事都已完成：
-
-1. **OKX 首单已默认切为 `market`**：更新了 [src/config.rs](file:///Users/ningweiyu/Documents/funding_farming/src/config.rs#L131)、[config.example.toml](file:///Users/ningweiyu/Documents/funding_farming/config.example.toml#L30)、[src/strategy/state.rs](file:///Users/ningweiyu/Documents/funding_farming/src/strategy/state.rs#L604-L632) 单测与 [DESIGN.md](file:///Users/ningweiyu/Documents/funding_farming/DESIGN.md) 配置表；`cargo test --locked --all-targets` **87 passed / 0 failed / 1 ignored**。
-2. **新版 `DESIGN.md` 编写规范**（已将第 2 节升级为**三图配合**，并补充业务图约束）：
-
----
-
 # `DESIGN.md` 编写规范
 
 ## 1. 文档定位与分工

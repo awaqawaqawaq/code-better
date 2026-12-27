@@ -70,7 +70,7 @@ fi
 printf 'Initializing code-better standards (%s@%s)...\n' "$REPO" "$REF"
 
 fetch_file "AGENTS.md" "AGENTS.md"
-fetch_file "comment.md" "${DOCS_DIR}/comment.md"
-fetch_file "design.md" "${DOCS_DIR}/design.md"
+fetch_file "docs/standards/comment.md" "${DOCS_DIR}/comment.md"
+fetch_file "docs/standards/design.md" "${DOCS_DIR}/design.md"
 
 printf 'Done.\n'
